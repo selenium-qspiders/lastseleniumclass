@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[execution happening in :chrome]]>
+    </line>
+    <line>
+      <![CDATA[execution happening in :qa]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-12-31T13:13:20 IST" name="Suite" finished-at="2026-12-31T13:13:26 IST" duration-ms="5766">
+    <groups>
+    </groups>
+    <test started-at="2026-12-31T13:13:20 IST" name="Test" finished-at="2026-12-31T13:13:26 IST" duration-ms="5766">
+      <class name="com.lifeshield.testcases.TC_001_RegisterCustomer">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.lifeshield.testcases.TC_001_RegisterCustomer@4690b489]" started-at="2026-12-31T13:13:20 IST" name="setup" finished-at="2026-12-31T13:13:23 IST" duration-ms="3478" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[execution happening in :chrome]]>
+            </line>
+            <line>
+              <![CDATA[execution happening in :qa]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginInsuranceAdvisor()[pri:0, instance:com.lifeshield.testcases.TC_001_RegisterCustomer@4690b489]" started-at="2026-12-31T13:13:24 IST" name="loginInsuranceAdvisor" finished-at="2026-12-31T13:13:24 IST" duration-ms="442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginInsuranceAdvisor -->
+        <test-method signature="registerCustomer()[pri:0, instance:com.lifeshield.testcases.TC_001_RegisterCustomer@4690b489]" started-at="2026-12-31T13:13:24 IST" name="registerCustomer" finished-at="2026-12-31T13:13:26 IST" depends-on-methods="com.lifeshield.testcases.TC_001_RegisterCustomer.loginInsuranceAdvisor" duration-ms="1810" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerCustomer -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.lifeshield.testcases.TC_001_RegisterCustomer@4690b489]" started-at="2026-12-31T13:13:26 IST" name="teardown" finished-at="2026-12-31T13:13:26 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.lifeshield.testcases.TC_001_RegisterCustomer -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
